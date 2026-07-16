@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Fiesta - Order Your Feast</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+}
+
+.container{
+width:1000px;
+background:rgba(255,255,255,0.25);
+backdrop-filter:blur(12px);
+border-radius:25px;
+padding:30px;
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.heading{
+text-align:center;
+margin-bottom:30px;
+}
+
+.heading h1{
+font-size:50px;
+color:#d90429;
+}
+
+.heading p{
+font-size:18px;
+color:#444;
+}
+
+.content{
+display:flex;
+gap:40px;
+align-items:center;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.left{
+width:400px;
+text-align:center;
+}
+
+.left img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.offer{
+margin-top:20px;
+background:white;
+padding:15px;
+border-radius:15px;
+font-size:20px;
+font-weight:bold;
+color:#ff5a5f;
+}
+
+.right{
+width:420px;
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+input,select,textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border-radius:12px;
+border:1px solid #ccc;
+font-size:16px;
+outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+border:2px solid #ff6b6b;
+}
+
+button{
+width:100%;
+padding:15px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:linear-gradient(to right,#ff512f,#ff9966);
+color:white;
+cursor:pointer;
+transition:0.4s;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.footer{
+text-align:center;
+margin-top:20px;
+color:#555;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heading">
+<h1>🍕 Order Your Feast 🍔</h1>
+<p>Delicious food delivered fresh to your doorstep.</p>
+</div>
+
+<div class="content">
+
+<div class="left">
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"
+alt="Food">
+
+<div class="offer">
+🎉 Flat 20% OFF on Your First Order!
+</div>
+
+</div>
+
+<div class="right">
+
+<input type="text" placeholder="Your Name">
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="text" placeholder="Delivery Address">
+
+<select>
+<option>Select Your Meal</option>
+<option>Pizza</option>
+<option>Burger</option>
+<option>Biryani</option>
+<option>Pasta</option>
+<option>Ice Cream</option>
+</select>
+
+<textarea rows="4"
+placeholder="Special Instructions"></textarea>
+
+<button>Place Order</button>
+
+</div>
+
+</div>
+
+<div class="footer">
+❤️ Thank You For Choosing Food Fiesta ❤️
+</div>
+
+</div>
+
+</body>
+</html>
